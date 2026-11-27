@@ -85,8 +85,8 @@ class Militay_plane extends plane {
         super.land();
     }
 
-
-    
+   void fuel_type(){
+      System.out.println(ariline + "uses " + fuel_type + " for fliying ");
 }
 
 
@@ -110,6 +110,7 @@ public class about_super {
 
         Militay_plane MP1 = new Militay_plane("HAL Tejas", "45447ft", "Petrol" ,450 , 550);
         MP1.Carry_wepons();
+       MP1.fuel_type();
 
     }
 }
