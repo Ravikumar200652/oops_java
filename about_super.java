@@ -68,6 +68,30 @@ class passenger_plane extends plane {
         super.land();
     }
 }
+class Militay_plane extends plane {
+    int Carry_wepons_capacity;
+    int max_speed;
+
+    Militay_plane(String ariline,String flying_alt,String fuel_type , int Carry_wepons_capacity , int max_speed) {
+        super(ariline, flying_alt, flying_alt);
+        this.Carry_wepons_capacity = Carry_wepons_capacity;
+        this.max_speed = max_speed;
+    }
+
+    
+    void Carry_wepons(){
+        super.takeoff();
+        System.out.println(ariline + " plane carries " + Carry_wepons_capacity+ " wepons");
+        super.land();
+    }
+
+
+    
+}
+
+
+
+
 public class about_super {
     public static void main(String[] args) {
         passenger_plane pl1 = new passenger_plane("indigo passenger", "1230ft" , "Disel", 245);
@@ -82,6 +106,10 @@ public class about_super {
 
         cargo_plane cp1 = new cargo_plane("kingfisher cargo","800ft","CNG","60tons");
         cp1.Carry_cargo();
+
+
+        Militay_plane MP1 = new Militay_plane("HAL Tejas", "45447ft", "Petrol" ,450 , 550);
+        MP1.Carry_wepons();
 
     }
 }
